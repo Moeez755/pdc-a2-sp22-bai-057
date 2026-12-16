@@ -1,0 +1,17 @@
+{
+  "id": "mokhag/food101-trainer",
+  "title": "food101-trainer",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "dansbecker/food-101",
+    "mokhag/food101-batches",
+    "mokhag/food101-checkpoint"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

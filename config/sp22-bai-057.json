@@ -1,0 +1,11 @@
+{
+  "student_id": "SP22-BAI-057",
+  "name": "MOEEZ-UR-REHMAN",
+  "seed": 392809626,
+  "dataset": "dansbecker/food-101",
+  "train_frac": 0.7,
+  "test_frac": 0.2,
+  "reserved_frac": 0.1,
+  "github_repo": "pdc-a2-sp22-bai-057",
+  "dockerhub_repo": "sp22-bai-057-food101"
+}

@@ -1,0 +1,6 @@
+*.pt
+*.zip
+train.txt
+test.txt
+__pycache__/
+tmp_ckpt/

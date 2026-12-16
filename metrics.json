@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.8567,
+  "model_version": "build-1",
+  "trained_on_batch": "none",
+  "gpus": 2,
+  "train_minutes": 89.5,
+  "student_id": "SP22-BAI-057"
+}
